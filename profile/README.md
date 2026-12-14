@@ -14,7 +14,8 @@
 <p align="center">
   <a href="https://github.com/taskdeskdev/taskdesk"><b>Repository</b></a> ·
   <a href="https://taskdesk.dev"><b>Website</b></a> ·
-  <a href="https://github.com/taskdeskdev/taskdesk/discussions"><b>Discussions</b></a>
+  <a href="https://github.com/taskdeskdev/taskdesk/discussions"><b>Discussions</b></a> ·
+  <a href="https://discord.gg/2MFMbFEd"><b>Discord</b></a>
 </p>
 
 <br>
