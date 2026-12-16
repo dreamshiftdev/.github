@@ -22,7 +22,7 @@
 
 - **Asks once.** Small questions get answered for you. One card reaches you when only you can decide.
 - **Signs in without seeing your passwords.** Its own vault, 1Password, Bitwarden or KeePassXC types the login and the code into the page.
-- **Any engine.** Claude Code, OpenAI Codex, Google Antigravity, OpenRouter, Ollama and LM Studio. When one runs out of quota, tasks move to the next.
+- **Any engine.** Claude Code, OpenAI Codex, Google Antigravity, OpenRouter, Ollama and LM Studio. When one runs out of quota, chats move to the next.
 - **Bots.** Hand off a whole job. A Bot wakes up on its own, works within its level and budget, and tells you only what is new.
 - **Your setup stays.** CLAUDE.md, skills, hooks and every MCP connector just work.
 - **On every screen.** Desktop, browser, iPhone, Android, WhatsApp, Slack or email. Agents keep working while your laptop sleeps.
