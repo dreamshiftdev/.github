@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://taskdesk.dev">
-    <img src="taskdesk-icon.png" alt="Taskdesk" width="96">
+  <a href="https://dreamshift.dev">
+    <img src="dreamshift-icon.png" alt="Dreamshift" width="96">
   </a>
 </p>
 
@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://taskdesk.dev/get-started.html"><b>Get started</b></a> ·
-  <a href="https://taskdesk.dev/download.html"><b>Download</b></a> ·
-  <a href="https://taskdesk.dev/docs/"><b>Docs</b></a> ·
+  <a href="https://dreamshift.dev/get-started.html"><b>Get started</b></a> ·
+  <a href="https://dreamshift.dev/download.html"><b>Download</b></a> ·
+  <a href="https://dreamshift.dev/docs/"><b>Docs</b></a> ·
   <a href="https://github.com/dreamshiftdev/dreamshift"><b>Source code</b></a>
 </p>
 
@@ -32,10 +32,10 @@ Free and open source under the MIT license.
 <p align="center">
   <a href="https://discord.gg/2MFMbFEd">Discord</a> ·
   <a href="https://github.com/dreamshiftdev/dreamshift/discussions">Discussions</a> ·
-  <a href="https://x.com/taskdeskapp">X</a> ·
-  <a href="https://bsky.app/profile/taskdesk.dev">Bluesky</a> ·
-  <a href="https://www.youtube.com/@taskdeskapp">YouTube</a> ·
-  <a href="https://taskdesk.dev/changelog/">Changelog</a>
+  <a href="https://x.com/dreamshiftdev">X</a> ·
+  <a href="https://bsky.app/profile/dreamshift.dev">Bluesky</a> ·
+  <a href="https://www.youtube.com/@dreamshiftdev">YouTube</a> ·
+  <a href="https://dreamshift.dev/changelog/">Changelog</a>
 </p>
 
-<p align="center"><sub>Taskdesk is made by Sauerbier &amp; Gutberlet GmbH · Also from us: <a href="https://github.com/linedesk/linedesk">Linedesk</a>, the open-source AI receptionist · <a href="https://taskdesk.dev/privacy.html">Privacy</a></sub></p>
+<p align="center"><sub>Dreamshift (formerly Taskdesk) is made by Sauerbier &amp; Gutberlet GmbH · Also from us: <a href="https://github.com/linedesk/linedesk">Linedesk</a>, the open-source AI receptionist · <a href="https://dreamshift.dev/privacy.html">Privacy</a></sub></p>
