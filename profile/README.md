@@ -15,7 +15,7 @@
   <a href="https://taskdesk.dev/get-started.html"><b>Get started</b></a> ·
   <a href="https://taskdesk.dev/download.html"><b>Download</b></a> ·
   <a href="https://taskdesk.dev/docs/"><b>Docs</b></a> ·
-  <a href="https://github.com/taskdeskdev/taskdesk"><b>Source code</b></a>
+  <a href="https://github.com/dreamshiftdev/dreamshift"><b>Source code</b></a>
 </p>
 
 <br>
@@ -31,7 +31,7 @@ Free and open source under the MIT license.
 
 <p align="center">
   <a href="https://discord.gg/2MFMbFEd">Discord</a> ·
-  <a href="https://github.com/taskdeskdev/taskdesk/discussions">Discussions</a> ·
+  <a href="https://github.com/dreamshiftdev/dreamshift/discussions">Discussions</a> ·
   <a href="https://x.com/taskdeskapp">X</a> ·
   <a href="https://bsky.app/profile/taskdesk.dev">Bluesky</a> ·
   <a href="https://www.youtube.com/@taskdeskapp">YouTube</a> ·
